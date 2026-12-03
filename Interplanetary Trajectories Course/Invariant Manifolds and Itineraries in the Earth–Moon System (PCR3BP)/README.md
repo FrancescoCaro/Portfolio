@@ -86,10 +86,7 @@ To compile the report, keep `Homework2_report.tex` and the folder `figs_report/`
 .
 ├── README.md
 ├── Homework2_report.pdf       # full report (theory, implementation, results)
-├── Homework2_report.tex       # LaTeX source
 ├── Homework2_interpl.m        # MATLAB code
-├── report_numbers.txt         # numerical output used in the report
-├── figs_report/               # vector PDF figures used in the report
 └── figures/                   # PNG figures used in this README
 ```
 
